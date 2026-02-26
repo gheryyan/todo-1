@@ -1,0 +1,27 @@
+import React from 'react';
+import InputTodo from './components/InputTodo';
+import TodoList from './components/TodoList';
+
+function App() {
+  return (
+    <div className="min-h-screen bg-white">
+      
+      <header className="bg-[#F2F2F2] py-16 flex flex-col items-center justify-center">
+        <div className="flex items-center gap-3">
+          <span className="text-3xl">🚀</span>
+          <h1 className="text-4xl font-black italic">
+            <span className="text-[#4EA8DE]">to</span>
+            <span className="text-[#5E60CE]">do</span>
+          </h1>
+        </div>
+      </header>
+
+      <main className="-mt-8 max-w-2xl mx-auto px-4">
+        <InputTodo />
+        <TodoList />
+      </main>
+    </div>
+  );
+}
+
+export default App;

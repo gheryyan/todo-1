@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@theme {
+  --color-todo-blue: #4EA8DE;
+  --color-todo-purple: #5E60CE;
+  --color-todo-blue-dark: #1E6F9F;
+}
+body {
+  background-color: #ffffff; 
+  font-family: 'Inter', sans-serif;
+}
+
+.header-bg {
+  background-color: #F2F2F2;
+  height: 200px;
+}
