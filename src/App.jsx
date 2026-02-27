@@ -1,6 +1,7 @@
-import React from 'react';
+import React, { Suspense, lazy } from 'react';
 import InputTodo from './components/InputTodo';
-import TodoList from './components/TodoList';
+
+const TodoList = lazy(() => import('./components/TodoList'));
 
 function App() {
   return (
@@ -18,7 +19,17 @@ function App() {
 
       <main className="-mt-8 max-w-2xl mx-auto px-4">
         <InputTodo />
-        <TodoList />
+
+        <Suspense
+          fallback={
+            <div className="text-center mt-10 text-gray-400">
+              Loading List...
+            </div>
+          }
+        >
+          <TodoList />
+        </Suspense>
+
       </main>
     </div>
   );

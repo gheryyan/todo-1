@@ -4,6 +4,7 @@ import { Provider } from 'react-redux'
 import './index.css'
 import App from './App.jsx'
 import store from './redux/store'   
+import { registerSW } from 'virtual:pwa-register';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -12,3 +13,4 @@ createRoot(document.getElementById('root')).render(
     </Provider>
   </StrictMode>,
 )
+registerSW({ immediate: true });
